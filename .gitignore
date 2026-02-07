@@ -1,0 +1,8 @@
+node_modules/
+abc
+package.json
+package-lock.json
+jsconfig.json
+postcss.config.js
+tailwind.config.js
+vite.config.mjs

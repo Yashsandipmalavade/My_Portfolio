@@ -1,0 +1,171 @@
+
+/* Full section */
+.about-section {
+  padding: 100px 50px;
+  /* background: #ffffff; */
+  display: flex;
+  justify-content: center;
+  /* width: 100%; */
+  margin-left: 80px;
+  margin-right: 50px;
+  /* border: 2px solid black; */
+}
+
+/* Content wrapper */
+.about-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 120px;
+  flex-wrap: wrap;
+}
+
+/* Left side text */
+.about-left {
+  flex: 1;
+  min-width: 300px;
+  text-align: left;
+}
+
+.welcome-text {
+  font-size: 18px;
+  /* color: #333; */
+}
+
+.mobile-block {
+  color: #007bff;
+}
+
+/* Main heading animation */
+.animated-text {
+  font-size: 40px;
+  font-weight: 700;
+  margin-top: 20px;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+/* Rotating text */
+.animated-info {
+  height: 40px;
+  overflow: hidden;
+  display: inline-block;
+}
+
+.animated-item {
+  display: block;
+  animation: rotateText 6s infinite;
+  color: #007bff;
+}
+
+@keyframes rotateText {
+  0% { transform: translateY(0); }
+  33% { transform: translateY(-40px); }
+  66% { transform: translateY(-80px); }
+  100% { transform: translateY(0); }
+}
+
+/* Description text */
+.description {
+  width: 90%;
+  font-size: 17px;
+  color: #444;
+  margin-top: 15px;
+  line-height: 1.5;
+}
+
+/* Buttons */
+.btn-group {
+  margin-top: 25px;
+  display: flex;
+  gap: 60px;
+}
+
+.btn {
+  padding: 10px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.primary-btn {
+  background: #007bff;
+  color: white;
+}
+
+.primary-btn:hover {
+  background: #0056d6;
+}
+
+.secondary-btn {
+  border: 2px solid #007bff;
+  color: #007bff;
+}
+
+.secondary-btn:hover {
+  background: #007bff;
+  color: white;
+}
+
+/* Right Image */
+.about-right {
+  flex: 1;
+  text-align: center;
+}
+
+.about-img {
+  width: 90%;
+  max-width: 400px;
+  border-radius: 20px;
+  animation: floatImg 4s infinite ease-in-out;
+}
+
+@keyframes floatImg {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0); }
+}
+
+/* Name */
+.name-heading {
+  font-size: 48px;
+  font-weight: 700;
+  margin-top: -10px;
+  color: #0d6efd;
+}
+
+/* Main intro line */
+.intro-heading {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+/* Animated role text */
+.role-animated {
+  margin-top: 10px;
+  font-size: 28px;
+  font-weight: 600;
+  height: 1.3em;  
+  line-height: 1.3em;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  color: #00c389;
+}
+
+.role {
+  height: 1.3em;  
+  line-height: 1.3em;
+  animation: slide 6s infinite;
+}
+
+@keyframes slide {
+  0% { transform: translateY(0); }
+  33% { transform: translateY(-1.3em); }
+  66% { transform: translateY(-2.6em); }
+  100% { transform: translateY(0); }
+}

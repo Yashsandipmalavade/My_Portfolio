@@ -1,0 +1,143 @@
+.resume{
+  padding: 0px 80px;
+  
+}
+.resume:hover {
+  transform: translateY(-6px);
+  /* box-shadow:linear-gradient(rgb(235, 185, 150)); */
+  box-shadow: 0 150px 350px rgba(223, 136, 2, 0.2);
+}
+
+.exp-cont{
+  margin-top:92px;
+}
+.row{
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    gap: 30px;
+}
+.Experi-edu {
+  text-align: center;
+  font-size: 2.8rem;
+  font-weight: 700;
+  position: relative;
+  /* color: #060c24; */
+}
+
+.h21 {
+  font-size: 2.4rem;
+  font-weight: 700;
+  color: #f8fafc;
+  position: relative;
+}
+
+.h21::after {
+  content: "";
+  width: 60px;
+  height: 4px;
+  background: #38bdf8;
+  display: block;
+  margin-top: 10px;
+  border-radius: 10px;
+}
+.timeline {
+  position: relative;
+  padding-left:0px;
+}
+
+.timeline::before {
+  content: "";
+  position: absolute;
+  left: 25px;
+  top: 0;
+  height: 100%;
+  width: 3px;
+  background: linear-gradient(to bottom, #38bdf8, transparent);
+}
+.timeline-wrapper {
+  display: flex;
+  flex-direction: columnf;
+  align-items: flex-start;
+  margin-bottom: 40px;
+  position: relative;
+}
+.timeline-yr {
+  min-width: 60px;
+  height: 60px;
+  background: #38bdf8;
+  color: #020617;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 0.9rem;
+  box-shadow: 0 0 0 10px rgba(56, 189, 350, 0.2);
+}
+.timeline-info {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(12px);
+  border-radius: 18px;
+  padding: 25px 50px;
+  margin-left: 35px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: all 0.35s ease;
+}
+
+.timeline-info:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 35px rgba(56, 189, 248, 0.25);
+}
+.timeline-info h3 {
+  font-size: 30px;
+  color: #43b5e6;
+  /* background: #38bdf8; */
+  margin-bottom: 8px;
+}
+
+.timeline-info small {
+  display: block;
+  font-size: 0.9rem;
+  color: #4669da;
+  margin-top: 4px;
+}
+.para {
+  font-size: 1.0rem;
+  line-height: 1.7;
+  /* color: black; */
+  margin-bottom: 8px;
+  list-style: none;
+  position: relative;
+  padding-left: 10px;
+}
+
+.para::before {
+  content: "▹";
+  /* position:relative; */
+  left: 0;
+  color: #11678b;
+  font-weight: bold;
+}
+.timeline-info a {
+  color: #2492c2;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.timeline-info a:hover {
+  text-decoration: underline;
+}
+@media (max-width: 768px) {
+  .timeline {
+    padding-left: 20px;
+  }
+
+  .timeline-info {
+    margin-left: 15px;
+  }
+
+  .h21 {
+    font-size: 2rem;
+  }
+}
